@@ -1,0 +1,11 @@
+{
+  "name": "io.github.checkedprice/checkedprice-mcp",
+  "description": "Real-time verified tech deals and price history index for Spain (Amazon ES & AliExpress).",
+  "homepage": "https://checkedprice.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://checkedprice.com/mcp"
+    }
+  ]
+}
